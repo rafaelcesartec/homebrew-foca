@@ -2,9 +2,9 @@ class Foca < Formula
   desc "Screen recorder for Mac with automatic zoom and a built-in editor"
   homepage "https://foca.rafaelcesar.com"
   # nounzip: o zip tem só o Foca.app e o Homebrew entraria nele; o ditto desfaz o zip do jeito que foi feito.
-  url "https://github.com/rafaelcesartec/foca-releases/releases/download/v1.0.0/Foca.zip", using: :nounzip
-  version "1.0.0"
-  sha256 "1ae1821f7cc78d1e0f7896ae9a9e9d683555b0cb14bb1bca6029f8b9ddca5161"
+  url "https://github.com/rafaelcesartec/foca-releases/releases/download/v0.2.0/Foca.zip", using: :nounzip
+  version "0.2.0"
+  sha256 "a1c07833d81cf0f96351532d1d907d13deb988f29b59097c5a6c5b67ce7ea451"
   license :cannot_represent
 
   depends_on macos: :sequoia
