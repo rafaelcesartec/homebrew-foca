@@ -1,2 +1,7 @@
-# homebrew-foca
-Homebrew tap for Foca: brew install rafaelcesartec/foca/foca
+# Homebrew tap for Foca
+
+```bash
+brew install rafaelcesartec/foca/foca
+```
+
+Foca is a Mac screen recorder that edits itself: [foca.rafaelcesar.com](https://foca.rafaelcesar.com).
