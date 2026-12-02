@@ -8,7 +8,6 @@ cask "foca" do
   desc "Screen recorder and video editor with automatic zoom and captions"
   homepage "https://foca.rafaelcesar.com/"
 
-  auto_updates true
   depends_on macos: :sequoia
 
   app "Foca.app"
