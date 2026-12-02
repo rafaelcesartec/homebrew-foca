@@ -1,16 +1,12 @@
 cask "foca" do
-  version "0.4.0"
-  sha256 "09bee68cfa32e154a660495e4b1c770d54f059e46b8331d37168d0e4b6432890"
+  # O Foca se atualiza sozinho: o cask baixa sempre a última versão e não precisa mudar a cada lançamento.
+  version :latest
+  sha256 :no_check
 
-  url "https://github.com/rafaelcesartec/foca/releases/download/v#{version}/Foca.dmg"
+  url "https://github.com/rafaelcesartec/foca/releases/latest/download/Foca.dmg"
   name "Foca"
   desc "Screen recorder and video editor with automatic zoom and captions"
   homepage "https://foca.rafaelcesar.com/"
-
-  livecheck do
-    url :url
-    strategy :github_latest
-  end
 
   auto_updates true
   depends_on macos: :sequoia
