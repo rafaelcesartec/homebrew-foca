@@ -12,9 +12,4 @@ cask "foca" do
 
   app "Foca.app"
   binary "#{appdir}/Foca.app/Contents/MacOS/Foca", target: "foca"
-
-  caveats <<~EOS
-    Foca is not notarized yet. The first time, macOS blocks it:
-    open System Settings › Privacy & Security and click Open Anyway.
-  EOS
 end

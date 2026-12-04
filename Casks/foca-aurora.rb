@@ -16,7 +16,5 @@ cask "foca-aurora" do
   caveats <<~EOS
     Aurora gets new features first, straight from development, and may have bugs.
     It is a separate app: you can keep Foca installed next to it.
-    Foca is not notarized yet. The first time, macOS blocks it:
-    open System Settings › Privacy & Security and click Open Anyway.
   EOS
 end
